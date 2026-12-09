@@ -1,0 +1,74 @@
+name: Gold4Cast Forecast Feed
+
+# Runs the Gold4Cast pipeline (TGJU refresh -> XGBoost quantile training ->
+# forecast -> scorecard) and commits forecast.json plus the updated state
+# CSVs back to this repository's main branch. The Baran Gold Flutter app
+# fetches forecast.json from raw.githubusercontent.com.
+
+on:
+  schedule:
+    # 14:05 UTC == ~17:35 Tehran, after the local market closes.
+    - cron: '5 14 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gold4cast-forecast
+  cancel-in-progress: false
+
+jobs:
+  forecast:
+    name: Train, forecast, publish feed
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install forecasting stack
+        run: |
+          python -m pip install -U pip
+          python -m pip install -r requirements.txt requests
+
+      - name: Refresh market data from TGJU (best-effort)
+        run: |
+          if python fetch_tgju.py --out market_data.csv --drop-today; then
+            echo "TGJU history refreshed"
+          else
+            echo "TGJU refresh failed; continuing with committed CSV"
+          fi
+          if python fetch_tgju.py --snapshot --out live_snapshot.csv; then
+            echo "live snapshot written"
+          else
+            echo "no live snapshot; forecast will use last historical row"
+            rm -f live_snapshot.csv
+          fi
+
+      - name: Train XGBoost and forecast
+        env:
+          OMP_NUM_THREADS: '2'
+        run: python forecast_xgboost_live.py
+
+      - name: Update scorecard
+        run: python scorecard_update.py || echo "scorecard update skipped"
+
+      - name: Emit compact app feed
+        run: python emit_forecast_json.py
+
+      - name: Commit results to main
+        run: |
+          git config user.name "Baran Dev"
+          git config user.email "dev@baran.apps"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "feed unchanged; nothing to publish"
+          else
+            git commit -m "feed: Gold4Cast forecast $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
+            echo "published"
+          fi

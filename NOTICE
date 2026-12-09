@@ -1,0 +1,7 @@
+Gold4Cast — probabilistic forecast of Iran 18k gold price (XGBoost Quantile)
+Copyright the Gold4Cast authors. Licensed under the Apache License, Version 2.0
+(see LICENSE in this directory).
+
+This directory vendors the Gold4Cast v1.0 package (unmodified except for the
+removal of its own .github/.gitignore) and adds emit_forecast_json.py, which
+produces the compact forecast.json feed consumed by the Baran Gold Flutter app.

@@ -1,0 +1,93 @@
+{
+ "schema": 1,
+ "generatedAtUtc": "2026-12-09T14:54:21Z",
+ "model": {
+  "name": "Gold4Cast",
+  "algo": "XGBoost Quantile Regression (Q10/Q50/Q90)",
+  "inputs": [
+   "gold18_toman",
+   "usd_irr",
+   "xau_usd"
+  ],
+  "packageVersion": "1.0.3",
+  "license": "Apache-2.0"
+ },
+ "asOf": {
+  "dataDate": "2026-12-03",
+  "dataJalali": "1405/09/12",
+  "generatedJalali": "1405/09/18"
+ },
+ "current": {
+  "gold18Toman": 26352800.0,
+  "live": false,
+  "liveSnapshot": null
+ },
+ "horizons": [
+  {
+   "label": "3M",
+   "tradingDays": 63,
+   "targetDate": "2027-03-03",
+   "targetJalali": "1405/12/12",
+   "q10": 24385670.0,
+   "q50": 29619832.0,
+   "q90": 36575541.0,
+   "q10ChangePct": -7.46,
+   "q50ChangePct": 12.4,
+   "q90ChangePct": 38.79
+  },
+  {
+   "label": "6M",
+   "tradingDays": 126,
+   "targetDate": "2027-06-03",
+   "targetJalali": "1406/03/13",
+   "q10": 21568192.0,
+   "q50": 29931279.0,
+   "q90": 45676239.0,
+   "q10ChangePct": -18.16,
+   "q50ChangePct": 13.58,
+   "q90ChangePct": 73.33
+  },
+  {
+   "label": "12M",
+   "tradingDays": 252,
+   "targetDate": "2027-12-03",
+   "targetJalali": "1406/09/12",
+   "q10": 23648344.0,
+   "q50": 35426572.0,
+   "q90": 62344078.0,
+   "q10ChangePct": -10.26,
+   "q50ChangePct": 34.43,
+   "q90ChangePct": 136.57
+  }
+ ],
+ "scorecard": {
+  "evaluations": 0,
+  "byHorizon": {},
+  "last": null
+ },
+ "validation": {
+  "source": "gold4cast-v1-backtest-131-origins",
+  "directionAccuracyPct": {
+   "3M": 71.76,
+   "6M": 83.97,
+   "12M": 90.08,
+   "all": 81.93
+  },
+  "mapePct": {
+   "3M": 12.86,
+   "6M": 18.89,
+   "12M": 29.55,
+   "all": 20.43
+  },
+  "bandCoveragePct": {
+   "3M": 68.7,
+   "6M": 61.83,
+   "12M": 63.36
+  }
+ },
+ "dataFreshness": {
+  "source": "history-csv",
+  "lastDate": "2026-12-03"
+ },
+ "disclaimer": "پیش‌بینی آماری است و قطعیت ندارد؛ شوک‌های بازار می‌توانند نتیجه را عوض کنند. این گزارش به‌تنهایی دستور خرید یا فروش نیست."
+}
