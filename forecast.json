@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAtUtc": "2026-12-09T15:04:29Z",
+ "generatedAtUtc": "2026-12-10T15:37:30Z",
  "model": {
   "name": "Gold4Cast",
   "algo": "XGBoost Quantile Regression (Q10/Q50/Q90)",
@@ -13,56 +13,56 @@
   "license": "Apache-2.0"
  },
  "asOf": {
-  "dataDate": "2026-12-08",
-  "dataJalali": "1405/09/17",
-  "generatedJalali": "1405/09/18"
+  "dataDate": "2026-12-09",
+  "dataJalali": "1405/09/18",
+  "generatedJalali": "1405/09/19"
  },
  "current": {
-  "gold18Toman": 26058700.0,
+  "gold18Toman": 26144500.0,
   "live": true,
   "liveSnapshot": {
-   "gold18Toman": 26058700.0,
-   "usdIrr": 2912100.0,
-   "xauUsd": 3776.41,
-   "quoteTime": "15:04"
+   "gold18Toman": 26144500.0,
+   "usdIrr": 2900000.0,
+   "xauUsd": 3762.91,
+   "quoteTime": "15:37"
   }
  },
  "horizons": [
   {
    "label": "3M",
    "tradingDays": 63,
-   "targetDate": "2027-03-08",
-   "targetJalali": "1405/12/17",
-   "q10": 24475043.0,
-   "q50": 28799347.0,
-   "q90": 35707559.0,
-   "q10ChangePct": -6.08,
-   "q50ChangePct": 10.52,
-   "q90ChangePct": 37.03
+   "targetDate": "2027-03-09",
+   "targetJalali": "1405/12/18",
+   "q10": 24585978.0,
+   "q50": 28414517.0,
+   "q90": 36512251.0,
+   "q10ChangePct": -5.96,
+   "q50ChangePct": 8.68,
+   "q90ChangePct": 39.66
   },
   {
    "label": "6M",
    "tradingDays": 126,
-   "targetDate": "2027-06-08",
-   "targetJalali": "1406/03/18",
-   "q10": 25332721.0,
-   "q50": 30718203.0,
-   "q90": 46250016.0,
-   "q10ChangePct": -2.79,
-   "q50ChangePct": 17.88,
-   "q90ChangePct": 77.48
+   "targetDate": "2027-06-09",
+   "targetJalali": "1406/03/19",
+   "q10": 25154908.0,
+   "q50": 31103606.0,
+   "q90": 44343522.0,
+   "q10ChangePct": -3.79,
+   "q50ChangePct": 18.97,
+   "q90ChangePct": 69.61
   },
   {
    "label": "12M",
    "tradingDays": 252,
-   "targetDate": "2027-12-08",
-   "targetJalali": "1406/09/17",
-   "q10": 26657455.0,
-   "q50": 38412149.0,
-   "q90": 64996460.0,
-   "q10ChangePct": 2.3,
-   "q50ChangePct": 47.41,
-   "q90ChangePct": 149.42
+   "targetDate": "2027-12-09",
+   "targetJalali": "1406/09/18",
+   "q10": 26579522.0,
+   "q50": 37284410.0,
+   "q90": 64850586.0,
+   "q10ChangePct": 1.66,
+   "q50ChangePct": 42.61,
+   "q90ChangePct": 148.05
   }
  ],
  "scorecard": {
@@ -92,7 +92,7 @@
  },
  "dataFreshness": {
   "source": "live-snapshot",
-  "lastDate": "2026-12-08"
+  "lastDate": "2026-12-09"
  },
  "disclaimer": "پیش‌بینی آماری است و قطعیت ندارد؛ شوک‌های بازار می‌توانند نتیجه را عوض کنند. این گزارش به‌تنهایی دستور خرید یا فروش نیست."
 }
