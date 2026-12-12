@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAtUtc": "2026-12-11T15:28:52Z",
+ "generatedAtUtc": "2026-12-12T14:58:42Z",
  "model": {
   "name": "Gold4Cast",
   "algo": "XGBoost Quantile Regression (Q10/Q50/Q90)",
@@ -15,7 +15,7 @@
  "asOf": {
   "dataDate": "2026-12-10",
   "dataJalali": "1405/09/19",
-  "generatedJalali": "1405/09/20"
+  "generatedJalali": "1405/09/21"
  },
  "current": {
   "gold18Toman": 26343300.0,
@@ -23,8 +23,8 @@
   "liveSnapshot": {
    "gold18Toman": 26343300.0,
    "usdIrr": 2907100.0,
-   "xauUsd": 3762.12,
-   "quoteTime": "15:28"
+   "xauUsd": 3698.68,
+   "quoteTime": "14:58"
   }
  },
  "horizons": [
@@ -34,10 +34,10 @@
    "targetDate": "2027-03-10",
    "targetJalali": "1405/12/19",
    "q10": 24742113.0,
-   "q50": 29569989.0,
+   "q50": 29354819.0,
    "q90": 36620356.0,
    "q10ChangePct": -6.08,
-   "q50ChangePct": 12.25,
+   "q50ChangePct": 11.43,
    "q90ChangePct": 39.01
   },
   {
@@ -58,11 +58,11 @@
    "targetDate": "2027-12-10",
    "targetJalali": "1406/09/19",
    "q10": 26873246.0,
-   "q50": 38766251.0,
-   "q90": 63912305.0,
+   "q50": 38533227.0,
+   "q90": 63968649.0,
    "q10ChangePct": 2.01,
-   "q50ChangePct": 47.16,
-   "q90ChangePct": 142.61
+   "q50ChangePct": 46.27,
+   "q90ChangePct": 142.83
   }
  ],
  "scorecard": {
