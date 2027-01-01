@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAtUtc": "2026-12-31T14:45:57Z",
+ "generatedAtUtc": "2027-01-01T14:44:35Z",
  "model": {
   "name": "Gold4Cast",
   "algo": "XGBoost Quantile Regression (Q10/Q50/Q90)",
@@ -13,56 +13,56 @@
   "license": "Apache-2.0"
  },
  "asOf": {
-  "dataDate": "2026-12-30",
-  "dataJalali": "1405/10/09",
-  "generatedJalali": "1405/10/10"
+  "dataDate": "2026-12-31",
+  "dataJalali": "1405/10/10",
+  "generatedJalali": "1405/10/11"
  },
  "current": {
-  "gold18Toman": 25211700.0,
+  "gold18Toman": 25259200.0,
   "live": true,
   "liveSnapshot": {
-   "gold18Toman": 25211700.0,
-   "usdIrr": 2910300.0,
-   "xauUsd": 3540.87,
-   "quoteTime": "14:45"
+   "gold18Toman": 25259200.0,
+   "usdIrr": 2938100.0,
+   "xauUsd": 3523.98,
+   "quoteTime": "14:44"
   }
  },
  "horizons": [
   {
    "label": "3M",
    "tradingDays": 63,
-   "targetDate": "2027-03-30",
-   "targetJalali": "1406/01/10",
-   "q10": 23773844.0,
-   "q50": 27731424.0,
-   "q90": 34358820.0,
-   "q10ChangePct": -5.7,
-   "q50ChangePct": 9.99,
-   "q90ChangePct": 36.28
+   "targetDate": "2027-03-31",
+   "targetJalali": "1406/01/11",
+   "q10": 23856833.0,
+   "q50": 28149709.0,
+   "q90": 34659158.0,
+   "q10ChangePct": -5.55,
+   "q50ChangePct": 11.44,
+   "q90ChangePct": 37.21
   },
   {
    "label": "6M",
    "tradingDays": 126,
    "targetDate": "2027-06-30",
    "targetJalali": "1406/04/09",
-   "q10": 24399535.0,
-   "q50": 28974446.0,
-   "q90": 43275923.0,
-   "q10ChangePct": -3.22,
-   "q50ChangePct": 14.92,
-   "q90ChangePct": 71.65
+   "q10": 24641093.0,
+   "q50": 30414924.0,
+   "q90": 42034242.0,
+   "q10ChangePct": -2.45,
+   "q50ChangePct": 20.41,
+   "q90ChangePct": 66.41
   },
   {
    "label": "12M",
    "tradingDays": 252,
-   "targetDate": "2027-12-30",
-   "targetJalali": "1406/10/09",
-   "q10": 25963164.0,
-   "q50": 35241104.0,
-   "q90": 59993807.0,
-   "q10ChangePct": 2.98,
-   "q50ChangePct": 39.78,
-   "q90ChangePct": 137.96
+   "targetDate": "2027-12-31",
+   "targetJalali": "1406/10/10",
+   "q10": 25571322.0,
+   "q50": 35271567.0,
+   "q90": 61051420.0,
+   "q10ChangePct": 1.24,
+   "q50ChangePct": 39.64,
+   "q90ChangePct": 141.7
   }
  ],
  "scorecard": {
@@ -92,7 +92,7 @@
  },
  "dataFreshness": {
   "source": "live-snapshot",
-  "lastDate": "2026-12-30"
+  "lastDate": "2026-12-31"
  },
  "disclaimer": "پیش‌بینی آماری است و قطعیت ندارد؛ شوک‌های بازار می‌توانند نتیجه را عوض کنند. این گزارش به‌تنهایی دستور خرید یا فروش نیست."
 }
